@@ -1,0 +1,521 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Katalog interaktif mobil dan motor listrik lengkap dengan spesifikasi baterai, jarak tempuh, waktu charging, dan harga OTR." />
+    <title>Katalog EV Interaktif — EVCharge</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Lewati ke konten utama</a>
+
+    <header class="navbar" id="navbar">
+      <div class="container navbar__inner">
+        <a href="index.html" class="brand" aria-label="EVCharge Beranda">
+          <span class="brand__mark">⚡</span>
+          <span class="brand__text">EV<span>Charge</span></span>
+        </a>
+        <nav class="navbar__menu" id="navMenu" aria-label="Navigasi utama">
+          <a href="index.html" class="navbar__link">Beranda</a>
+          <a href="katalog-ev.html" class="navbar__link is-active">Katalog EV</a>
+          <a href="spklu-charger.html" class="navbar__link">Peta SPKLU</a>
+          <a href="kalkulator-edukasi.html" class="navbar__link">Kalkulator &amp; Edukasi</a>
+          <a href="kontak-partner.html" class="navbar__link">Kontak &amp; Kemitraan</a>
+        </nav>
+        <button class="navbar__toggle" id="navToggle" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="navMenu"><span></span><span></span><span></span></button>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="page-head">
+        <div class="container">
+          <div class="breadcrumb"><a href="index.html">Beranda</a> / Katalog EV</div>
+          <h1>Katalog Model EV Interaktif</h1>
+          <p>Filter berdasarkan tipe kendaraan, jenis port pengisian, jarak tempuh, dan rentang harga untuk menemukan EV yang paling sesuai.</p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="catalog">
+            <!-- SIDEBAR FILTER -->
+            <aside class="filters" aria-label="Filter katalog">
+              <h2 class="filters__title">🎛️ Filter</h2>
+
+              <div class="filter-group">
+                <label for="filterType">Tipe Kendaraan</label>
+                <select id="filterType">
+                  <option value="all">Semua Tipe</option>
+                  <option value="mobil">Mobil Listrik</option>
+                  <option value="motor">Motor Listrik</option>
+                </select>
+              </div>
+
+              <div class="filter-group">
+                <label for="filterPort">Jenis Baterai / Port</label>
+                <select id="filterPort">
+                  <option value="all">Semua Port</option>
+                  <option value="type2">Type 2</option>
+                  <option value="ccs2">CCS2</option>
+                  <option value="gbt">GB/T</option>
+                </select>
+              </div>
+
+              <div class="filter-group">
+                <label for="filterRange">Jarak Tempuh</label>
+                <select id="filterRange">
+                  <option value="all">Semua Jarak</option>
+                  <option value="300">&gt; 300 km</option>
+                  <option value="500">&gt; 500 km</option>
+                </select>
+              </div>
+
+              <div class="filter-group">
+                <label for="filterPrice">Rentang Harga</label>
+                <select id="filterPrice">
+                  <option value="all">Semua Harga</option>
+                  <option value="under100">&lt; Rp 100 juta</option>
+                  <option value="100-500">Rp 100 – 500 juta</option>
+                  <option value="500-1000">Rp 500 juta – 1 M</option>
+                  <option value="above1000">&gt; Rp 1 M</option>
+                </select>
+              </div>
+
+              <button type="button" class="btn btn--outline btn--block" id="filterReset">Reset Filter</button>
+            </aside>
+
+            <!-- GRID KATALOG -->
+            <div class="catalog__main">
+              <div class="catalog__toolbar">
+                <p class="catalog__count" id="evCount">Menampilkan semua model</p>
+              </div>
+
+              <div class="ev-grid" id="evGrid">
+                <!-- 1 -->
+                <article class="ev-card" data-type="mobil" data-port="ccs2" data-range="481" data-price="782">
+                  <div class="ev-card__media ev-card__media--a">
+                    <img class="ev-card__photo" src="https://images.unsplash.com/photo-1617788138017-80ad40651399?auto=format&fit=crop&w=800&q=80" alt="Hyundai Ioniq 5 Signature" loading="lazy" />
+                    <span class="tag">Mobil Listrik</span>
+                  </div>
+                  <div class="ev-card__body">
+                    <span class="ev-card__type">Crossover EV · CCS2</span>
+                    <h3 class="ev-card__title">Hyundai Ioniq 5 Signature</h3>
+                    <div class="spec-list">
+                      <div class="spec">
+                        <div class="spec__label">Baterai</div>
+                        <div class="spec__value">72,6 kWh</div>
+                      </div>
+                      <div class="spec">
+                        <div class="spec__label">Jarak Maks</div>
+                        <div class="spec__value">481 km</div>
+                      </div>
+                      <div class="spec">
+                        <div class="spec__label">AC Charging</div>
+                        <div class="spec__value">7 jam</div>
+                      </div>
+                      <div class="spec">
+                        <div class="spec__label">DC Fast</div>
+                        <div class="spec__value">18 menit</div>
+                      </div>
+                    </div>
+                    <div class="ev-card__price">
+                      <div>
+                        <div class="spec__label">Harga OTR</div>
+                        <strong>Rp 782.000.000</strong>
+                      </div>
+                    </div>
+                    <div class="ev-card__actions">
+                      <a href="#" class="btn btn--sm btn--primary js-detail-btn">Detail Spesifikasi</a>
+                      <a href="kalkulator-edukasi.html" class="btn btn--sm btn--outline">Simulasi Hemat</a>
+                    </div>
+                  </div>
+                </article>
+
+                <!-- 2 -->
+                <article class="ev-card" data-type="mobil" data-port="gbt" data-range="300" data-price="299">
+                  <div class="ev-card__media ev-card__media--b">
+                    <img class="ev-card__photo" src="https://images.unsplash.com/photo-1593941707882-a5bba14938c7?auto=format&fit=crop&w=800&q=80" alt="Wuling Air EV Long Range" loading="lazy" />
+                    <span class="tag">Mobil Listrik</span>
+                  </div>
+                  <div class="ev-card__body">
+                    <span class="ev-card__type">City Car EV · GB/T</span>
+                    <h3 class="ev-card__title">Wuling Air EV Long Range</h3>
+                    <div class="spec-list">
+                      <div class="spec">
+                        <div class="spec__label">Baterai</div>
+                        <div class="spec__value">37,9 kWh</div>
+                      </div>
+                      <div class="spec">
+                        <div class="spec__label">Jarak Maks</div>
+                        <div class="spec__value">300 km</div>
+                      </div>
+                      <div class="spec">
+                        <div class="spec__label">AC Charging</div>
+                        <div class="spec__value">8 jam</div>
+                      </div>
+                      <div class="spec">
+                        <div class="spec__label">DC Fast</div>
+                        <div class="spec__value">45 menit</div>
+                      </div>
+                    </div>
+                    <div class="ev-card__price">
+                      <div>
+                        <div class="spec__label">Harga OTR</div>
+                        <strong>Rp 299.000.000</strong>
+                      </div>
+                    </div>
+                    <div class="ev-card__actions">
+                      <a href="#" class="btn btn--sm btn--primary js-detail-btn">Detail Spesifikasi</a>
+                      <a href="kalkulator-edukasi.html" class="btn btn--sm btn--outline">Simulasi Hemat</a>
+                    </div>
+                  </div>
+                </article>
+
+                <!-- 3 -->
+                <article class="ev-card" data-type="mobil" data-port="ccs2" data-range="650" data-price="719">
+                  <div class="ev-card__media ev-card__media--c">
+                    <img class="ev-card__photo" src="https://images.unsplash.com/photo-1617704548623-340376564e68?auto=format&fit=crop&w=800&q=80" alt="BYD Seal Premium" loading="lazy" />
+                    <span class="tag">Mobil Listrik</span>
+                  </div>
+                  <div class="ev-card__body">
+                    <span class="ev-card__type">Sedan EV · CCS2</span>
+                    <h3 class="ev-card__title">BYD Seal Premium</h3>
+                    <div class="spec-list">
+                      <div class="spec">
+                        <div class="spec__label">Baterai</div>
+                        <div class="spec__value">82,5 kWh</div>
+                      </div>
+                      <div class="spec">
+                        <div class="spec__label">Jarak Maks</div>
+                        <div class="spec__value">650 km</div>
+                      </div>
+                      <div class="spec">
+                        <div class="spec__label">AC Charging</div>
+                        <div class="spec__value">8 jam</div>
+                      </div>
+                      <div class="spec">
+                        <div class="spec__label">DC Fast</div>
+                        <div class="spec__value">26 menit</div>
+                      </div>
+                    </div>
+                    <div class="ev-card__price">
+                      <div>
+                        <div class="spec__label">Harga OTR</div>
+                        <strong>Rp 719.000.000</strong>
+                      </div>
+                    </div>
+                    <div class="ev-card__actions">
+                      <a href="#" class="btn btn--sm btn--primary js-detail-btn">Detail Spesifikasi</a>
+                      <a href="kalkulator-edukasi.html" class="btn btn--sm btn--outline">Simulasi Hemat</a>
+                    </div>
+                  </div>
+                </article>
+
+                <!-- 4 -->
+                <article class="ev-card" data-type="mobil" data-port="ccs2" data-range="500" data-price="1190">
+                  <div class="ev-card__media ev-card__media--a">
+                    <img class="ev-card__photo" src="https://images.unsplash.com/photo-1560958089-b8a1929cea89?auto=format&fit=crop&w=800&q=80" alt="Toyota bZ4X" loading="lazy" />
+                    <span class="tag">Mobil Listrik</span>
+                  </div>
+                  <div class="ev-card__body">
+                    <span class="ev-card__type">SUV EV · CCS2</span>
+                    <h3 class="ev-card__title">Toyota bZ4X</h3>
+                    <div class="spec-list">
+                      <div class="spec">
+                        <div class="spec__label">Baterai</div>
+                        <div class="spec__value">71,4 kWh</div>
+                      </div>
+                      <div class="spec">
+                        <div class="spec__label">Jarak Maks</div>
+                        <div class="spec__value">500 km</div>
+                      </div>
+                      <div class="spec">
+                        <div class="spec__label">AC Charging</div>
+                        <div class="spec__value">9 jam</div>
+                      </div>
+                      <div class="spec">
+                        <div class="spec__label">DC Fast</div>
+                        <div class="spec__value">30 menit</div>
+                      </div>
+                    </div>
+                    <div class="ev-card__price">
+                      <div>
+                        <div class="spec__label">Harga OTR</div>
+                        <strong>Rp 1.190.000.000</strong>
+                      </div>
+                    </div>
+                    <div class="ev-card__actions">
+                      <a href="#" class="btn btn--sm btn--primary js-detail-btn">Detail Spesifikasi</a>
+                      <a href="kalkulator-edukasi.html" class="btn btn--sm btn--outline">Simulasi Hemat</a>
+                    </div>
+                  </div>
+                </article>
+
+                <!-- 5 -->
+                <article class="ev-card" data-type="mobil" data-port="ccs2" data-range="430" data-price="498">
+                  <div class="ev-card__media ev-card__media--b">
+                    <img class="ev-card__photo" src="https://images.unsplash.com/photo-1619767886558-efdc259cde1a?auto=format&fit=crop&w=800&q=80" alt="Chery Omoda E5" loading="lazy" />
+                    <span class="tag">Mobil Listrik</span>
+                  </div>
+                  <div class="ev-card__body">
+                    <span class="ev-card__type">SUV EV · CCS2</span>
+                    <h3 class="ev-card__title">Chery Omoda E5</h3>
+                    <div class="spec-list">
+                      <div class="spec">
+                        <div class="spec__label">Baterai</div>
+                        <div class="spec__value">61,1 kWh</div>
+                      </div>
+                      <div class="spec">
+                        <div class="spec__label">Jarak Maks</div>
+                        <div class="spec__value">430 km</div>
+                      </div>
+                      <div class="spec">
+                        <div class="spec__label">AC Charging</div>
+                        <div class="spec__value">6 jam</div>
+                      </div>
+                      <div class="spec">
+                        <div class="spec__label">DC Fast</div>
+                        <div class="spec__value">28 menit</div>
+                      </div>
+                    </div>
+                    <div class="ev-card__price">
+                      <div>
+                        <div class="spec__label">Harga OTR</div>
+                        <strong>Rp 498.000.000</strong>
+                      </div>
+                    </div>
+                    <div class="ev-card__actions">
+                      <a href="#" class="btn btn--sm btn--primary js-detail-btn">Detail Spesifikasi</a>
+                      <a href="kalkulator-edukasi.html" class="btn btn--sm btn--outline">Simulasi Hemat</a>
+                    </div>
+                  </div>
+                </article>
+
+                <!-- 6 -->
+                <article class="ev-card" data-type="motor" data-port="type2" data-range="160" data-price="49">
+                  <div class="ev-card__media ev-card__media--c">
+                    <img class="ev-card__photo" src="https://images.unsplash.com/photo-1558981806-ec527fa84c39?auto=format&fit=crop&w=800&q=80" alt="Alva Cervo" loading="lazy" />
+                    <span class="tag">Motor Listrik</span>
+                  </div>
+                  <div class="ev-card__body">
+                    <span class="ev-card__type">Skutik Listrik · Type 2</span>
+                    <h3 class="ev-card__title">Alva Cervo</h3>
+                    <div class="spec-list">
+                      <div class="spec">
+                        <div class="spec__label">Baterai</div>
+                        <div class="spec__value">2,7 kWh</div>
+                      </div>
+                      <div class="spec">
+                        <div class="spec__label">Jarak Maks</div>
+                        <div class="spec__value">160 km</div>
+                      </div>
+                      <div class="spec">
+                        <div class="spec__label">AC Charging</div>
+                        <div class="spec__value">4 jam</div>
+                      </div>
+                      <div class="spec">
+                        <div class="spec__label">DC Fast</div>
+                        <div class="spec__value">—</div>
+                      </div>
+                    </div>
+                    <div class="ev-card__price">
+                      <div>
+                        <div class="spec__label">Harga OTR</div>
+                        <strong>Rp 49.000.000</strong>
+                      </div>
+                    </div>
+                    <div class="ev-card__actions">
+                      <a href="#" class="btn btn--sm btn--primary js-detail-btn">Detail Spesifikasi</a>
+                      <a href="kalkulator-edukasi.html" class="btn btn--sm btn--outline">Simulasi Hemat</a>
+                    </div>
+                  </div>
+                </article>
+
+                <!-- 7 -->
+                <article class="ev-card" data-type="motor" data-port="gbt" data-range="100" data-price="28">
+                  <div class="ev-card__media ev-card__media--a">
+                    <img class="ev-card__photo" src="https://images.unsplash.com/photo-1568772585407-9361f9bf3a87?auto=format&fit=crop&w=800&q=80" alt="Gesits G1" loading="lazy" />
+                    <span class="tag">Motor Listrik</span>
+                  </div>
+                  <div class="ev-card__body">
+                    <span class="ev-card__type">Skutik Listrik · GB/T</span>
+                    <h3 class="ev-card__title">Gesits G1</h3>
+                    <div class="spec-list">
+                      <div class="spec">
+                        <div class="spec__label">Baterai</div>
+                        <div class="spec__value">1,5 kWh</div>
+                      </div>
+                      <div class="spec">
+                        <div class="spec__label">Jarak Maks</div>
+                        <div class="spec__value">100 km</div>
+                      </div>
+                      <div class="spec">
+                        <div class="spec__label">AC Charging</div>
+                        <div class="spec__value">3 jam</div>
+                      </div>
+                      <div class="spec">
+                        <div class="spec__label">DC Fast</div>
+                        <div class="spec__value">—</div>
+                      </div>
+                    </div>
+                    <div class="ev-card__price">
+                      <div>
+                        <div class="spec__label">Harga OTR</div>
+                        <strong>Rp 28.000.000</strong>
+                      </div>
+                    </div>
+                    <div class="ev-card__actions">
+                      <a href="#" class="btn btn--sm btn--primary js-detail-btn">Detail Spesifikasi</a>
+                      <a href="kalkulator-edukasi.html" class="btn btn--sm btn--outline">Simulasi Hemat</a>
+                    </div>
+                  </div>
+                </article>
+
+                <!-- 8 -->
+                <article class="ev-card" data-type="motor" data-port="gbt" data-range="130" data-price="35">
+                  <div class="ev-card__media ev-card__media--b">
+                    <img class="ev-card__photo" src="https://images.unsplash.com/photo-1558981403-c5f9899a28bc?auto=format&fit=crop&w=800&q=80" alt="Polytron Fox 500 — motor listrik modern" loading="lazy" />
+                    <span class="tag">Motor Listrik</span>
+                  </div>
+                  <div class="ev-card__body">
+                    <span class="ev-card__type">Skutik Listrik · GB/T</span>
+                    <h3 class="ev-card__title">Polytron Fox 500</h3>
+                    <div class="spec-list">
+                      <div class="spec">
+                        <div class="spec__label">Baterai</div>
+                        <div class="spec__value">1,8 kWh</div>
+                      </div>
+                      <div class="spec">
+                        <div class="spec__label">Jarak Maks</div>
+                        <div class="spec__value">130 km</div>
+                      </div>
+                      <div class="spec">
+                        <div class="spec__label">AC Charging</div>
+                        <div class="spec__value">3,5 jam</div>
+                      </div>
+                      <div class="spec">
+                        <div class="spec__label">DC Fast</div>
+                        <div class="spec__value">—</div>
+                      </div>
+                    </div>
+                    <div class="ev-card__price">
+                      <div>
+                        <div class="spec__label">Harga OTR</div>
+                        <strong>Rp 35.000.000</strong>
+                      </div>
+                    </div>
+                    <div class="ev-card__actions">
+                      <a href="#" class="btn btn--sm btn--primary js-detail-btn">Detail Spesifikasi</a>
+                      <a href="kalkulator-edukasi.html" class="btn btn--sm btn--outline">Simulasi Hemat</a>
+                    </div>
+                  </div>
+                </article>
+
+                <!-- 9 -->
+                <article class="ev-card" data-type="motor" data-port="gbt" data-range="120" data-price="42">
+                  <div class="ev-card__media ev-card__media--c">
+                    <img class="ev-card__photo" src="https://images.unsplash.com/photo-1591637333184-19aa84b3e01f?auto=format&fit=crop&w=800&q=80" alt="United MX-1200" loading="lazy" />
+                    <span class="tag">Motor Listrik</span>
+                  </div>
+                  <div class="ev-card__body">
+                    <span class="ev-card__type">Motor Bebek Listrik · GB/T</span>
+                    <h3 class="ev-card__title">United MX-1200</h3>
+                    <div class="spec-list">
+                      <div class="spec">
+                        <div class="spec__label">Baterai</div>
+                        <div class="spec__value">1,8 kWh</div>
+                      </div>
+                      <div class="spec">
+                        <div class="spec__label">Jarak Maks</div>
+                        <div class="spec__value">120 km</div>
+                      </div>
+                      <div class="spec">
+                        <div class="spec__label">AC Charging</div>
+                        <div class="spec__value">4 jam</div>
+                      </div>
+                      <div class="spec">
+                        <div class="spec__label">DC Fast</div>
+                        <div class="spec__value">—</div>
+                      </div>
+                    </div>
+                    <div class="ev-card__price">
+                      <div>
+                        <div class="spec__label">Harga OTR</div>
+                        <strong>Rp 42.000.000</strong>
+                      </div>
+                    </div>
+                    <div class="ev-card__actions">
+                      <a href="#" class="btn btn--sm btn--primary js-detail-btn">Detail Spesifikasi</a>
+                      <a href="kalkulator-edukasi.html" class="btn btn--sm btn--outline">Simulasi Hemat</a>
+                    </div>
+                  </div>
+                </article>
+              </div>
+
+              <p class="ev-empty" id="evEmpty">😕 Tidak ada model EV yang cocok dengan filter Anda. Coba reset filter.</p>
+
+              <nav class="pagination" id="evPagination" aria-label="Navigasi halaman katalog"></nav>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__grid">
+        <div class="footer__brand">
+          <a href="index.html" class="brand brand--footer">
+            <span class="brand__mark">⚡</span>
+            <span class="brand__text">EV<span>Charge</span></span>
+          </a>
+          <p class="footer__desc">Ekosistem kendaraan listrik dan infrastruktur pengisian daya terpadu untuk mobilitas yang lebih bersih.</p>
+          <div class="socials">
+            <a href="#" aria-label="Instagram">IG</a>
+            <a href="#" aria-label="X / Twitter">X</a>
+            <a href="#" aria-label="YouTube">YT</a>
+            <a href="#" aria-label="LinkedIn">IN</a>
+          </div>
+        </div>
+        <div class="footer__col">
+          <h4>Navigasi Cepat</h4>
+          <a href="index.html">Beranda</a>
+          <a href="katalog-ev.html">Katalog EV</a>
+          <a href="spklu-charger.html">Peta SPKLU</a>
+          <a href="kalkulator-edukasi.html">Kalkulator &amp; Edukasi</a>
+          <a href="kontak-partner.html">Kontak &amp; Kemitraan</a>
+        </div>
+        <div class="footer__col">
+          <h4>Layanan</h4>
+          <a href="spklu-charger.html">Instalasi Home Charger</a>
+          <a href="kontak-partner.html">Kemitraan Lokasi SPKLU</a>
+          <a href="kalkulator-edukasi.html">Simulasi Penghematan</a>
+          <a href="kalkulator-edukasi.html">Pusat Edukasi EV</a>
+        </div>
+        <div class="footer__col">
+          <h4>Unduh Aplikasi</h4>
+          <a href="#" class="store-btn">📱 Google Play</a>
+          <a href="#" class="store-btn">🍎 App Store</a>
+          <p class="footer__note">Tersedia gratis untuk Android &amp; iOS.</p>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <div class="container footer__bottom-inner">
+          <span>© 2025 EVCharge Indonesia. Seluruh hak cipta dilindungi.</span>
+          <span>Dibangun untuk masa depan mobilitas bersih 🌱</span>
+        </div>
+      </div>
+    </footer>
+
+    <!-- ============ MODAL DETAIL SPESIFIKASI EV ============ -->
+    <div class="modal" id="evModal" role="dialog" aria-modal="true" aria-labelledby="evModalTitle" hidden>
+      <div class="modal__overlay" data-modal-close></div>
+      <div class="modal__dialog">
+        <button type="button" class="modal__close" data-modal-close aria-label="Tutup detail">×</button>
+        <div id="evModalContent" class="modal__content"></div>
+      </div>
+    </div>
+
+    <script src="js/main.js" defer></script>
+  </body>
+</html>

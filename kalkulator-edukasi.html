@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Kalkulator penghematan biaya BBM vs listrik dan pusat edukasi kendaraan listrik: perawatan baterai, tipe soket, mitos vs fakta." />
+    <title>Kalkulator &amp; Edukasi EV — EVCharge</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Lewati ke konten utama</a>
+
+    <header class="navbar" id="navbar">
+      <div class="container navbar__inner">
+        <a href="index.html" class="brand" aria-label="EVCharge Beranda">
+          <span class="brand__mark">⚡</span>
+          <span class="brand__text">EV<span>Charge</span></span>
+        </a>
+        <nav class="navbar__menu" id="navMenu" aria-label="Navigasi utama">
+          <a href="index.html" class="navbar__link">Beranda</a>
+          <a href="katalog-ev.html" class="navbar__link">Katalog EV</a>
+          <a href="spklu-charger.html" class="navbar__link">Peta SPKLU</a>
+          <a href="kalkulator-edukasi.html" class="navbar__link is-active">Kalkulator &amp; Edukasi</a>
+          <a href="kontak-partner.html" class="navbar__link">Kontak &amp; Kemitraan</a>
+        </nav>
+        <button class="navbar__toggle" id="navToggle" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="navMenu"><span></span><span></span><span></span></button>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="page-head">
+        <div class="container">
+          <div class="breadcrumb"><a href="index.html">Beranda</a> / Kalkulator &amp; Edukasi</div>
+          <h1>Kalkulator Hemat &amp; Pusat Edukasi</h1>
+          <p>Hitung sendiri penghematan biaya energi Anda dan pelajari hal-hal penting seputar kepemilikan kendaraan listrik.</p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section__head">
+            <span class="section__eyebrow">Simulasi Interaktif</span>
+            <h2 class="section__title">Kalkulator Hemat Energi &amp; Biaya</h2>
+            <p class="section__desc">Bandingkan biaya operasional kendaraan listrik dengan BBM dan lihat berapa besar penghematan Anda.</p>
+          </div>
+
+          <div class="calc">
+            <div class="calc__panel">
+              <!-- Info banner: menjelaskan logika kalkulator -->
+              <div class="calc__info">
+                <span class="calc__info-icon">💡</span>
+                <p>
+                  Kalkulator ini <strong>membandingkan</strong> biaya operasional kendaraan listrik dengan kendaraan BBM. Isi data kendaraan listrik Anda, lalu lengkapi data kendaraan BBM sebagai pembanding untuk melihat berapa besar
+                  penghematan yang bisa Anda dapatkan per bulan.
+                </p>
+              </div>
+
+              <!-- SECTION A: Data Kendaraan Listrik -->
+              <div class="calc__section">
+                <h4 class="calc__section-title">
+                  <span class="calc__section-badge calc__section-badge--ev">⚡</span>
+                  Data Kendaraan Listrik Anda
+                </h4>
+
+                <div class="calc__field">
+                  <label for="calcKm">Jarak Tempuh Harian</label>
+                  <div class="input-wrap">
+                    <input type="number" id="calcKm" value="40" min="1" max="1000" step="1" />
+                    <span class="unit">km</span>
+                  </div>
+                </div>
+
+                <div class="calc__field">
+                  <label for="calcEvEff">Konsumsi Listrik Kendaraan EV</label>
+                  <div class="input-wrap">
+                    <input type="number" id="calcEvEff" value="6" min="1" max="20" step="0.5" />
+                    <span class="unit">km/kWh</span>
+                  </div>
+                </div>
+
+                <div class="calc__field">
+                  <label for="calcTariff">Tarif Listrik PLN</label>
+                  <div class="input-wrap">
+                    <input type="number" id="calcTariff" value="1700" min="500" step="50" />
+                    <span class="unit">Rp/kWh</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- SECTION B: Data Kendaraan BBM (pembanding) -->
+              <div class="calc__section calc__section--bbm">
+                <h4 class="calc__section-title">
+                  <span class="calc__section-badge calc__section-badge--bbm">⛽</span>
+                  Kendaraan BBM — Sebagai Pembanding
+                </h4>
+                <p class="calc__section-note">Isi data kendaraan BBM yang biasa Anda gunakan (atau kendaraan BBM pada umumnya) untuk menghitung seberapa besar penghematan jika beralih ke kendaraan listrik.</p>
+
+                <div class="calc__field">
+                  <label for="calcFuelPrice">Harga BBM Fosil</label>
+                  <div class="input-wrap">
+                    <input type="number" id="calcFuelPrice" value="13500" min="1000" step="500" />
+                    <span class="unit">Rp/L</span>
+                  </div>
+                </div>
+
+                <div class="calc__field">
+                  <label for="calcFuelEff">Konsumsi BBM Kendaraan</label>
+                  <div class="input-wrap">
+                    <input type="number" id="calcFuelEff" value="12" min="1" max="50" step="0.5" />
+                    <span class="unit">km/L</span>
+                  </div>
+                </div>
+              </div>
+
+              <p class="form-note">*Perhitungan menggunakan asumsi pemakaian 30 hari per bulan.</p>
+            </div>
+
+            <div class="calc__results" id="calcResults">
+              <h3 class="calc__results-title">Hasil Simulasi Bulanan</h3>
+              <p class="calc__results-sub">Estimasi biaya energi &amp; penghematan Anda</p>
+
+              <div class="result-row"><span>Biaya kendaraan BBM</span><strong id="outBbm">Rp 0</strong></div>
+              <div class="result-row"><span>Biaya kendaraan listrik</span><strong id="outEv">Rp 0</strong></div>
+              <div class="result-row"><span>Jejak karbon BBM</span><strong id="outCo2Bbm">0 kg</strong></div>
+              <div class="result-row"><span>Jejak karbon listrik</span><strong id="outCo2Ev">0 kg</strong></div>
+
+              <div class="result-highlight">
+                <span class="result-highlight__label">Penghematan per bulan</span>
+                <div class="big" id="outSaving">Rp 0</div>
+                <span class="result-highlight__note" id="outSavingYear">Setara Rp 0 per tahun</span>
+              </div>
+
+              <div class="result-highlight result-highlight--green">
+                <span class="result-highlight__label">Emisi CO₂ terkurangi</span>
+                <div class="big" id="outCo2Saved">0 kg</div>
+                <span class="result-highlight__note">Per bulan dibanding kendaraan BBM</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--alt">
+        <div class="container">
+          <div class="section__head">
+            <span class="section__eyebrow">Pusat Edukasi</span>
+            <h2 class="section__title">Panduan Dasar Kepemilikan EV</h2>
+            <p class="section__desc">Pahami hal-hal teknis penting sebelum beralih ke kendaraan listrik.</p>
+          </div>
+
+          <div class="grid-3">
+            <article class="article-card">
+              <div class="article-card__icon">🔋</div>
+              <h3 class="article-card__title">Perawatan Baterai EV</h3>
+              <p class="article-card__desc">Jaga level baterai antara 20–80% untuk umur pakai optimal, hindari pengisian penuh setiap hari, dan parkir di area teduh agar suhu baterai stabil.</p>
+            </article>
+            <article class="article-card">
+              <div class="article-card__icon">🔌</div>
+              <h3 class="article-card__title">Tipe Soket Pengisian</h3>
+              <p class="article-card__desc">Type 2 untuk pengisian AC, CCS2 untuk DC fast charging mobil, dan GB/T yang umum pada motor listrik serta sebagian mobil entry-level.</p>
+            </article>
+            <article class="article-card">
+              <div class="article-card__icon">🧠</div>
+              <h3 class="article-card__title">Mitos vs Fakta</h3>
+              <p class="article-card__desc">Mitos: EV tidak kuat untuk perjalanan jauh. Fakta: dengan jarak tempuh 400–650 km dan jaringan SPKLU yang terus tumbuh, perjalanan antarkota semakin mudah.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section__head">
+            <span class="section__eyebrow">FAQ</span>
+            <h2 class="section__title">Pertanyaan yang Sering Diajukan</h2>
+          </div>
+
+          <div class="accordion">
+            <div class="acc-item">
+              <button class="acc-header" type="button" aria-expanded="false">
+                <span>Berapa lama waktu pengisian baterai mobil listrik?</span>
+                <span class="acc-icon">+</span>
+              </button>
+              <div class="acc-panel">
+                <p>Bergantung pada jenis charger. AC Slow Charging (7–22 kW) membutuhkan 6–9 jam untuk pengisian penuh, sementara DC Fast Charging (50–150 kW) dapat mengisi 10–80% dalam 20–45 menit.</p>
+              </div>
+            </div>
+
+            <div class="acc-item">
+              <button class="acc-header" type="button" aria-expanded="false">
+                <span>Apakah baterai EV perlu diganti secara berkala?</span>
+                <span class="acc-icon">+</span>
+              </button>
+              <div class="acc-panel">
+                <p>Tidak seperti aki konvensional, baterai traksi EV umumnya dirancang bertahan 8–10 tahun atau lebih. Sebagian besar produsen memberikan garansi baterai 8 tahun atau 160.000 km.</p>
+              </div>
+            </div>
+
+            <div class="acc-item">
+              <button class="acc-header" type="button" aria-expanded="false">
+                <span>Apa perbedaan Type 2, CCS2, dan GB/T?</span>
+                <span class="acc-icon">+</span>
+              </button>
+              <div class="acc-panel">
+                <p>
+                  Type 2 adalah konektor AC standar Eropa yang banyak dipakai di Indonesia. CCS2 merupakan Type 2 dengan tambahan pin DC untuk fast charging. GB/T adalah standar Tiongkok yang umum pada motor listrik dan mobil listrik
+                  entry-level.
+                </p>
+              </div>
+            </div>
+
+            <div class="acc-item">
+              <button class="acc-header" type="button" aria-expanded="false">
+                <span>Berapa biaya listrik sebenarnya untuk mengisi EV di rumah?</span>
+                <span class="acc-icon">+</span>
+              </button>
+              <div class="acc-panel">
+                <p>Dengan konsumsi rata-rata 6 km/kWh dan tarif Rp 1.700/kWh, biaya per kilometer hanya sekitar Rp 283 — jauh lebih murah dibanding kendaraan BBM yang bisa mencapai Rp 1.100/km.</p>
+              </div>
+            </div>
+
+            <div class="acc-item">
+              <button class="acc-header" type="button" aria-expanded="false">
+                <span>Apakah pengisian daya EV merusak instalasi listrik rumah?</span>
+                <span class="acc-icon">+</span>
+              </button>
+              <div class="acc-panel">
+                <p>Selama dilakukan oleh teknisi bersertifikat dan daya rumah mencukupi, instalasi wallbox aman. Kami melakukan survei daya dan pemasangan MCB khusus sebelum instalasi dilakukan.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__grid">
+        <div class="footer__brand">
+          <a href="index.html" class="brand brand--footer">
+            <span class="brand__mark">⚡</span>
+            <span class="brand__text">EV<span>Charge</span></span>
+          </a>
+          <p class="footer__desc">Ekosistem kendaraan listrik dan infrastruktur pengisian daya terpadu untuk mobilitas yang lebih bersih.</p>
+          <div class="socials">
+            <a href="#" aria-label="Instagram">IG</a>
+            <a href="#" aria-label="X / Twitter">X</a>
+            <a href="#" aria-label="YouTube">YT</a>
+            <a href="#" aria-label="LinkedIn">IN</a>
+          </div>
+        </div>
+        <div class="footer__col">
+          <h4>Navigasi Cepat</h4>
+          <a href="index.html">Beranda</a>
+          <a href="katalog-ev.html">Katalog EV</a>
+          <a href="spklu-charger.html">Peta SPKLU</a>
+          <a href="kalkulator-edukasi.html">Kalkulator &amp; Edukasi</a>
+          <a href="kontak-partner.html">Kontak &amp; Kemitraan</a>
+        </div>
+        <div class="footer__col">
+          <h4>Layanan</h4>
+          <a href="spklu-charger.html">Instalasi Home Charger</a>
+          <a href="kontak-partner.html">Kemitraan Lokasi SPKLU</a>
+          <a href="kalkulator-edukasi.html">Simulasi Penghematan</a>
+          <a href="kalkulator-edukasi.html">Pusat Edukasi EV</a>
+        </div>
+        <div class="footer__col">
+          <h4>Unduh Aplikasi</h4>
+          <a href="#" class="store-btn">📱 Google Play</a>
+          <a href="#" class="store-btn">🍎 App Store</a>
+          <p class="footer__note">Tersedia gratis untuk Android &amp; iOS.</p>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <div class="container footer__bottom-inner">
+          <span>© 2025 EVCharge Indonesia. Seluruh hak cipta dilindungi.</span>
+          <span>Dibangun untuk masa depan mobilitas bersih 🌱</span>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/main.js" defer></script>
+  </body>
+</html>

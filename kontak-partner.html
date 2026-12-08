@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Daftarkan lokasi Anda sebagai mitra SPKLU atau hubungi tim layanan EVCharge untuk pertanyaan umum dan dukungan teknis." />
+    <title>Kontak &amp; Kemitraan SPKLU — EVCharge</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Lewati ke konten utama</a>
+
+    <header class="navbar" id="navbar">
+      <div class="container navbar__inner">
+        <a href="index.html" class="brand" aria-label="EVCharge Beranda">
+          <span class="brand__mark">⚡</span>
+          <span class="brand__text">EV<span>Charge</span></span>
+        </a>
+        <nav class="navbar__menu" id="navMenu" aria-label="Navigasi utama">
+          <a href="index.html" class="navbar__link">Beranda</a>
+          <a href="katalog-ev.html" class="navbar__link">Katalog EV</a>
+          <a href="spklu-charger.html" class="navbar__link">Peta SPKLU</a>
+          <a href="kalkulator-edukasi.html" class="navbar__link">Kalkulator &amp; Edukasi</a>
+          <a href="kontak-partner.html" class="navbar__link is-active">Kontak &amp; Kemitraan</a>
+        </nav>
+        <button class="navbar__toggle" id="navToggle" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="navMenu"><span></span><span></span><span></span></button>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="page-head">
+        <div class="container">
+          <div class="breadcrumb"><a href="index.html">Beranda</a> / Kontak &amp; Kemitraan</div>
+          <h1>Kontak &amp; Kemitraan SPKLU</h1>
+          <p>Punya lahan strategis atau butuh bantuan teknis? Tim kami siap membantu Anda.</p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="form-grid">
+            <!-- FORM KEMITRAAN -->
+            <div class="form-card">
+              <div class="form-card__head">
+                <span class="form-card__icon">🤝</span>
+                <div>
+                  <h2 class="form-card__title">Formulir Kemitraan Lokasi SPKLU</h2>
+                  <p class="form-card__sub">Daftarkan lahan atau bisnis Anda sebagai lokasi pengisian daya.</p>
+                </div>
+              </div>
+
+              <form class="form" id="partnerForm" novalidate>
+                <div class="form-row">
+                  <div>
+                    <label for="partnerName">Nama Bisnis / Institusi</label>
+                    <input type="text" id="partnerName" name="partnerName" placeholder="Contoh: PT Maju Bersama" required />
+                  </div>
+                  <div>
+                    <label for="partnerLand">Tipe Lahan</label>
+                    <select id="partnerLand" name="partnerLand" required>
+                      <option value="">Pilih tipe lahan</option>
+                      <option value="ritel">Ritel / Mall</option>
+                      <option value="hotel">Hotel / Restoran</option>
+                      <option value="kantor">Gedung Kantor</option>
+                      <option value="parkir">Area Parkir Umum</option>
+                      <option value="spbu">SPBU / Rest Area</option>
+                      <option value="lainnya">Lainnya</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div>
+                  <label for="partnerAddress">Alamat Lengkap Lokasi</label>
+                  <textarea id="partnerAddress" name="partnerAddress" placeholder="Jalan, nomor, kelurahan, kota, kode pos" required></textarea>
+                </div>
+
+                <div class="form-row">
+                  <div>
+                    <label for="partnerContact">Nama Penanggung Jawab</label>
+                    <input type="text" id="partnerContact" name="partnerContact" placeholder="Nama lengkap" required />
+                  </div>
+                  <div>
+                    <label for="partnerPhone">Nomor WhatsApp</label>
+                    <input type="text" id="partnerPhone" name="partnerPhone" placeholder="08xxxxxxxxxx" required />
+                  </div>
+                </div>
+
+                <button type="submit" class="btn btn--primary btn--block">Kirim Pengajuan Kemitraan</button>
+                <p class="form-alert" id="partnerAlert">✅ Terima kasih! Pengajuan kemitraan Anda telah kami terima. Tim kami akan menghubungi Anda dalam 2×24 jam.</p>
+              </form>
+            </div>
+
+            <!-- FORM KONTAK -->
+            <div class="form-card">
+              <div class="form-card__head">
+                <span class="form-card__icon">✉️</span>
+                <div>
+                  <h2 class="form-card__title">Formulir Kontak Layanan</h2>
+                  <p class="form-card__sub">Sampaikan pertanyaan umum atau kebutuhan dukungan teknis.</p>
+                </div>
+              </div>
+
+              <form class="form" id="contactForm" novalidate>
+                <div>
+                  <label for="contactName">Nama Lengkap</label>
+                  <input type="text" id="contactName" name="contactName" placeholder="Nama Anda" required />
+                </div>
+
+                <div>
+                  <label for="contactEmail">Alamat Email</label>
+                  <input type="email" id="contactEmail" name="contactEmail" placeholder="nama@email.com" required />
+                </div>
+
+                <div>
+                  <label for="contactSubject">Subjek</label>
+                  <select id="contactSubject" name="contactSubject" required>
+                    <option value="">Pilih subjek</option>
+                    <option value="umum">Pertanyaan Umum</option>
+                    <option value="teknis">Dukungan Teknis</option>
+                    <option value="instalasi">Pemesanan Instalasi Home Charger</option>
+                    <option value="lainnya">Lainnya</option>
+                  </select>
+                </div>
+
+                <div>
+                  <label for="contactMessage">Pesan</label>
+                  <textarea id="contactMessage" name="contactMessage" placeholder="Tuliskan pesan Anda di sini…" required></textarea>
+                </div>
+
+                <button type="submit" class="btn btn--primary btn--block">Kirim Pesan</button>
+                <p class="form-alert" id="contactAlert">✅ Pesan Anda berhasil terkirim. Tim layanan pelanggan akan segera merespons.</p>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--alt">
+        <div class="container">
+          <div class="section__head">
+            <span class="section__eyebrow">FAQ</span>
+            <h2 class="section__title">Pertanyaan Seputar Layanan &amp; Kemitraan</h2>
+          </div>
+
+          <div class="accordion">
+            <div class="acc-item">
+              <button class="acc-header" type="button" aria-expanded="false">
+                <span>Berapa lama garansi wallbox charger yang dipasang?</span>
+                <span class="acc-icon">+</span>
+              </button>
+              <div class="acc-panel">
+                <p>Garansi perangkat berkisar 2–3 tahun tergantung paket yang dipilih (7 kW, 11 kW, atau 22 kW), sementara garansi pengerjaan instalasi diberikan 12 bulan sejak tanggal pemasangan.</p>
+              </div>
+            </div>
+
+            <div class="acc-item">
+              <button class="acc-header" type="button" aria-expanded="false">
+                <span>Bagaimana prosedur tambah daya listrik rumah untuk wallbox?</span>
+                <span class="acc-icon">+</span>
+              </button>
+              <div class="acc-panel">
+                <p>Tim kami akan melakukan survei daya awal. Jika daya rumah belum mencukupi (umumnya minimal 4.400 VA untuk 7 kW), kami akan membantu proses pengajuan tambah daya ke PLN sebelum instalasi dilakukan.</p>
+              </div>
+            </div>
+
+            <div class="acc-item">
+              <button class="acc-header" type="button" aria-expanded="false">
+                <span>Apakah lokasi SPKLU mitra terintegrasi dengan aplikasi EVCharge?</span>
+                <span class="acc-icon">+</span>
+              </button>
+              <div class="acc-panel">
+                <p>Ya. Seluruh lokasi mitra yang telah aktif akan tampil di aplikasi dan situs EVCharge, lengkap dengan status ketersediaan real-time, jenis port, serta tombol petunjuk navigasi.</p>
+              </div>
+            </div>
+
+            <div class="acc-item">
+              <button class="acc-header" type="button" aria-expanded="false">
+                <span>Berapa lama proses verifikasi pengajuan kemitraan?</span>
+                <span class="acc-icon">+</span>
+              </button>
+              <div class="acc-panel">
+                <p>Verifikasi awal memakan waktu 2–5 hari kerja. Setelah itu tim pengembangan bisnis akan menjadwalkan survei lokasi dan pembahasan skema kerja sama.</p>
+              </div>
+            </div>
+
+            <div class="acc-item">
+              <button class="acc-header" type="button" aria-expanded="false">
+                <span>Apakah bisa mengajukan lebih dari satu lokasi kemitraan?</span>
+                <span class="acc-icon">+</span>
+              </button>
+              <div class="acc-panel">
+                <p>Tentu. Anda dapat mengirimkan formulir terpisah untuk setiap lokasi, atau menyertakan daftar lokasi tambahan pada kolom alamat agar tim kami dapat menindaklanjuti secara bersamaan.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__grid">
+        <div class="footer__brand">
+          <a href="index.html" class="brand brand--footer">
+            <span class="brand__mark">⚡</span>
+            <span class="brand__text">EV<span>Charge</span></span>
+          </a>
+          <p class="footer__desc">Ekosistem kendaraan listrik dan infrastruktur pengisian daya terpadu untuk mobilitas yang lebih bersih.</p>
+          <div class="socials">
+            <a href="#" aria-label="Instagram">IG</a>
+            <a href="#" aria-label="X / Twitter">X</a>
+            <a href="#" aria-label="YouTube">YT</a>
+            <a href="#" aria-label="LinkedIn">IN</a>
+          </div>
+        </div>
+        <div class="footer__col">
+          <h4>Navigasi Cepat</h4>
+          <a href="index.html">Beranda</a>
+          <a href="katalog-ev.html">Katalog EV</a>
+          <a href="spklu-charger.html">Peta SPKLU</a>
+          <a href="kalkulator-edukasi.html">Kalkulator &amp; Edukasi</a>
+          <a href="kontak-partner.html">Kontak &amp; Kemitraan</a>
+        </div>
+        <div class="footer__col">
+          <h4>Layanan</h4>
+          <a href="spklu-charger.html">Instalasi Home Charger</a>
+          <a href="kontak-partner.html">Kemitraan Lokasi SPKLU</a>
+          <a href="kalkulator-edukasi.html">Simulasi Penghematan</a>
+          <a href="kalkulator-edukasi.html">Pusat Edukasi EV</a>
+        </div>
+        <div class="footer__col">
+          <h4>Unduh Aplikasi</h4>
+          <a href="#" class="store-btn">📱 Google Play</a>
+          <a href="#" class="store-btn">🍎 App Store</a>
+          <p class="footer__note">Tersedia gratis untuk Android &amp; iOS.</p>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <div class="container footer__bottom-inner">
+          <span>© 2025 EVCharge Indonesia. Seluruh hak cipta dilindungi.</span>
+          <span>Dibangun untuk masa depan mobilitas bersih 🌱</span>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/main.js" defer></script>
+  </body>
+</html>

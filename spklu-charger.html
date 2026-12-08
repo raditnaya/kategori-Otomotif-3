@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Pencari lokasi SPKLU real-time dan layanan pemasangan home charger bersertifikat untuk rumah Anda." />
+    <title>Peta SPKLU &amp; Home Charger — EVCharge</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Lewati ke konten utama</a>
+
+    <header class="navbar" id="navbar">
+      <div class="container navbar__inner">
+        <a href="index.html" class="brand" aria-label="EVCharge Beranda">
+          <span class="brand__mark">⚡</span>
+          <span class="brand__text">EV<span>Charge</span></span>
+        </a>
+        <nav class="navbar__menu" id="navMenu" aria-label="Navigasi utama">
+          <a href="index.html" class="navbar__link">Beranda</a>
+          <a href="katalog-ev.html" class="navbar__link">Katalog EV</a>
+          <a href="spklu-charger.html" class="navbar__link is-active">Peta SPKLU</a>
+          <a href="kalkulator-edukasi.html" class="navbar__link">Kalkulator &amp; Edukasi</a>
+          <a href="kontak-partner.html" class="navbar__link">Kontak &amp; Kemitraan</a>
+        </nav>
+        <button class="navbar__toggle" id="navToggle" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="navMenu"><span></span><span></span><span></span></button>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="page-head">
+        <div class="container">
+          <div class="breadcrumb"><a href="index.html">Beranda</a> / Peta SPKLU</div>
+          <h1>Peta SPKLU &amp; Solusi Home Charger</h1>
+          <p>Temukan stasiun pengisian terdekat dengan status real-time, atau pesan pemasangan wallbox di rumah Anda.</p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section__head section__head--left">
+            <span class="section__eyebrow">Station Locator</span>
+            <h2 class="section__title">Cari Stasiun Pengisian Daya</h2>
+          </div>
+
+          <div class="search-panel">
+            <div class="search-bar">
+              <input type="text" id="spkluSearch" placeholder="🔍 Cari kota, nama stasiun, atau alamat…" aria-label="Cari lokasi SPKLU" />
+            </div>
+            <div class="chip-row" role="group" aria-label="Filter jenis charger">
+              <button type="button" class="chip is-active" data-charger-filter="all">Semua Charger</button>
+              <button type="button" class="chip" data-charger-filter="ac">AC Slow Charging</button>
+              <button type="button" class="chip" data-charger-filter="dc">DC Fast Charging</button>
+              <button type="button" class="chip" data-charger-filter="ultra">Ultra Fast Charging</button>
+            </div>
+            <p class="catalog__count" id="spkluCount">Menampilkan semua stasiun</p>
+          </div>
+
+          <div class="spklu-grid">
+            <article class="spklu-card" data-charger="dc" data-search="spklu plaza indonesia jakarta pusat jl. m.h. thamrin">
+              <div class="spklu-card__head">
+                <h3 class="spklu-card__title">SPKLU Plaza Indonesia</h3>
+                <span class="status status--open"><span class="status__dot"></span>Tersedia</span>
+              </div>
+              <p class="spklu-card__addr">📍 Jl. M.H. Thamrin No. 28–30, Jakarta Pusat</p>
+              <div class="port-list">
+                <span class="port-tag">CCS2</span>
+                <span class="port-tag">Type 2</span>
+                <span class="port-tag">50 kW</span>
+              </div>
+              <div class="spklu-card__foot">
+                <span class="spklu-card__meta">🕒 24 Jam · 3 Slot</span>
+                <a href="https://www.google.com/maps/dir/?api=1&destination=Plaza+Indonesia+Jakarta" target="_blank" rel="noopener noreferrer" class="btn btn--sm btn--primary">Petunjuk Navigasi</a>
+              </div>
+            </article>
+
+            <article class="spklu-card" data-charger="ultra" data-search="spklu rest area km 57 tol jakarta cikampek karawang">
+              <div class="spklu-card__head">
+                <h3 class="spklu-card__title">SPKLU Rest Area KM 57</h3>
+                <span class="status status--busy"><span class="status__dot"></span>Dipakai</span>
+              </div>
+              <p class="spklu-card__addr">📍 Tol Jakarta–Cikampek KM 57, Karawang, Jawa Barat</p>
+              <div class="port-list">
+                <span class="port-tag">CCS2</span>
+                <span class="port-tag">150 kW</span>
+              </div>
+              <div class="spklu-card__foot">
+                <span class="spklu-card__meta">🕒 24 Jam · 2 Slot</span>
+                <a href="https://www.google.com/maps/dir/?api=1&destination=Rest+Area+KM+57+Tol+Jakarta+Cikampek" target="_blank" rel="noopener noreferrer" class="btn btn--sm btn--primary">Petunjuk Navigasi</a>
+              </div>
+            </article>
+
+            <article class="spklu-card" data-charger="ac" data-search="spklu grand indonesia jakarta pusat bundaran hi">
+              <div class="spklu-card__head">
+                <h3 class="spklu-card__title">SPKLU Grand Indonesia</h3>
+                <span class="status status--open"><span class="status__dot"></span>Tersedia</span>
+              </div>
+              <p class="spklu-card__addr">📍 Jl. M.H. Thamrin No. 1, Jakarta Pusat</p>
+              <div class="port-list">
+                <span class="port-tag">Type 2</span>
+                <span class="port-tag">22 kW</span>
+              </div>
+              <div class="spklu-card__foot">
+                <span class="spklu-card__meta">🕒 10.00–22.00 · 4 Slot</span>
+                <a href="https://www.google.com/maps/dir/?api=1&destination=Grand+Indonesia+Jakarta" target="_blank" rel="noopener noreferrer" class="btn btn--sm btn--primary">Petunjuk Navigasi</a>
+              </div>
+            </article>
+
+            <article class="spklu-card" data-charger="dc" data-search="spklu trans studio mall bandung jawa barat">
+              <div class="spklu-card__head">
+                <h3 class="spklu-card__title">SPKLU Trans Studio Mall</h3>
+                <span class="status status--open"><span class="status__dot"></span>Tersedia</span>
+              </div>
+              <p class="spklu-card__addr">📍 Jl. Gatot Subroto No. 289, Bandung</p>
+              <div class="port-list">
+                <span class="port-tag">CCS2</span>
+                <span class="port-tag">GB/T</span>
+                <span class="port-tag">60 kW</span>
+              </div>
+              <div class="spklu-card__foot">
+                <span class="spklu-card__meta">🕒 10.00–22.00 · 2 Slot</span>
+                <a href="https://www.google.com/maps/dir/?api=1&destination=Trans+Studio+Mall+Bandung" target="_blank" rel="noopener noreferrer" class="btn btn--sm btn--primary">Petunjuk Navigasi</a>
+              </div>
+            </article>
+
+            <article class="spklu-card" data-charger="ac" data-search="spklu ubud central park bali gianyar">
+              <div class="spklu-card__head">
+                <h3 class="spklu-card__title">SPKLU Ubud Central Park</h3>
+                <span class="status status--open"><span class="status__dot"></span>Tersedia</span>
+              </div>
+              <p class="spklu-card__addr">📍 Jl. Raya Ubud No. 12, Gianyar, Bali</p>
+              <div class="port-list">
+                <span class="port-tag">Type 2</span>
+                <span class="port-tag">11 kW</span>
+              </div>
+              <div class="spklu-card__foot">
+                <span class="spklu-card__meta">🕒 08.00–21.00 · 2 Slot</span>
+                <a href="https://www.google.com/maps/dir/?api=1&destination=Ubud+Central+Park+Bali" target="_blank" rel="noopener noreferrer" class="btn btn--sm btn--primary">Petunjuk Navigasi</a>
+              </div>
+            </article>
+
+            <article class="spklu-card" data-charger="ultra" data-search="spklu surabaya town square jawa timur">
+              <div class="spklu-card__head">
+                <h3 class="spklu-card__title">SPKLU Surabaya Town Square</h3>
+                <span class="status status--busy"><span class="status__dot"></span>Dipakai</span>
+              </div>
+              <p class="spklu-card__addr">📍 Jl. Adityawarman No. 55, Surabaya</p>
+              <div class="port-list">
+                <span class="port-tag">CCS2</span>
+                <span class="port-tag">120 kW</span>
+              </div>
+              <div class="spklu-card__foot">
+                <span class="spklu-card__meta">🕒 24 Jam · 4 Slot</span>
+                <a href="https://www.google.com/maps/dir/?api=1&destination=Surabaya+Town+Square" target="_blank" rel="noopener noreferrer" class="btn btn--sm btn--primary">Petunjuk Navigasi</a>
+              </div>
+            </article>
+          </div>
+
+          <p class="ev-empty" id="spkluEmpty">😕 Stasiun tidak ditemukan. Coba kata kunci lain atau ubah filter charger.</p>
+        </div>
+      </section>
+
+      <section class="section section--alt">
+        <div class="container">
+          <div class="section__head">
+            <span class="section__eyebrow">Home Charger Service</span>
+            <h2 class="section__title">Isi Daya di Rumah, Lebih Hemat &amp; Praktis</h2>
+            <p class="section__desc">Pemasangan wallbox oleh teknisi bersertifikat ketenagalistrikan, termasuk survei lokasi, instalasi kabel, dan garansi resmi.</p>
+          </div>
+
+          <div class="grid-3">
+            <article class="package">
+              <span class="package__badge">Paling Populer</span>
+              <h3 class="package__title">Wallbox 7 kW</h3>
+              <p class="package__sub">Cocok untuk mobil listrik harian &amp; motor listrik</p>
+              <div class="package__price">Rp 8.500.000<span>/ unit</span></div>
+              <ul class="package__list">
+                <li>✔ Charger AC 7 kW (Type 2)</li>
+                <li>✔ Kabel instalasi hingga 15 meter</li>
+                <li>✔ Sertifikasi ketenagalistrikan</li>
+                <li>✔ Garansi perangkat 2 tahun</li>
+                <li>✔ Survei lokasi gratis</li>
+              </ul>
+              <a href="kontak-partner.html" class="btn btn--primary btn--block">Pesan Instalasi</a>
+            </article>
+
+            <article class="package package--featured">
+              <span class="package__badge">Rekomendasi</span>
+              <h3 class="package__title">Wallbox 11 kW</h3>
+              <p class="package__sub">Pengisian lebih cepat untuk kendaraan premium</p>
+              <div class="package__price">Rp 12.900.000<span>/ unit</span></div>
+              <ul class="package__list">
+                <li>✔ Charger AC 11 kW (Type 2)</li>
+                <li>✔ Kabel instalasi hingga 25 meter</li>
+                <li>✔ Sertifikasi ketenagalistrikan</li>
+                <li>✔ Garansi perangkat 3 tahun</li>
+                <li>✔ Monitoring konsumsi via aplikasi</li>
+              </ul>
+              <a href="kontak-partner.html" class="btn btn--primary btn--block">Pesan Instalasi</a>
+            </article>
+
+            <article class="package">
+              <span class="package__badge">Bisnis</span>
+              <h3 class="package__title">Wallbox 22 kW</h3>
+              <p class="package__sub">Untuk fleet kendaraan &amp; bisnis komersial</p>
+              <div class="package__price">Rp 18.500.000<span>/ unit</span></div>
+              <ul class="package__list">
+                <li>✔ Charger AC 22 kW (Type 2)</li>
+                <li>✔ Kabel instalasi hingga 40 meter</li>
+                <li>✔ Sertifikasi ketenagalistrikan</li>
+                <li>✔ Garansi perangkat 3 tahun</li>
+                <li>✔ Prioritas dukungan teknis 24/7</li>
+              </ul>
+              <a href="kontak-partner.html" class="btn btn--primary btn--block">Pesan Instalasi</a>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__grid">
+        <div class="footer__brand">
+          <a href="index.html" class="brand brand--footer">
+            <span class="brand__mark">⚡</span>
+            <span class="brand__text">EV<span>Charge</span></span>
+          </a>
+          <p class="footer__desc">Ekosistem kendaraan listrik dan infrastruktur pengisian daya terpadu untuk mobilitas yang lebih bersih.</p>
+          <div class="socials">
+            <a href="#" aria-label="Instagram">IG</a>
+            <a href="#" aria-label="X / Twitter">X</a>
+            <a href="#" aria-label="YouTube">YT</a>
+            <a href="#" aria-label="LinkedIn">IN</a>
+          </div>
+        </div>
+        <div class="footer__col">
+          <h4>Navigasi Cepat</h4>
+          <a href="index.html">Beranda</a>
+          <a href="katalog-ev.html">Katalog EV</a>
+          <a href="spklu-charger.html">Peta SPKLU</a>
+          <a href="kalkulator-edukasi.html">Kalkulator &amp; Edukasi</a>
+          <a href="kontak-partner.html">Kontak &amp; Kemitraan</a>
+        </div>
+        <div class="footer__col">
+          <h4>Layanan</h4>
+          <a href="spklu-charger.html">Instalasi Home Charger</a>
+          <a href="kontak-partner.html">Kemitraan Lokasi SPKLU</a>
+          <a href="kalkulator-edukasi.html">Simulasi Penghematan</a>
+          <a href="kalkulator-edukasi.html">Pusat Edukasi EV</a>
+        </div>
+        <div class="footer__col">
+          <h4>Unduh Aplikasi</h4>
+          <a href="#" class="store-btn">📱 Google Play</a>
+          <a href="#" class="store-btn">🍎 App Store</a>
+          <p class="footer__note">Tersedia gratis untuk Android &amp; iOS.</p>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <div class="container footer__bottom-inner">
+          <span>© 2025 EVCharge Indonesia. Seluruh hak cipta dilindungi.</span>
+          <span>Dibangun untuk masa depan mobilitas bersih 🌱</span>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/main.js" defer></script>
+  </body>
+</html>
